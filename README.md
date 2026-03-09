@@ -1,6 +1,6 @@
 # Vending Machine API
 
-
+abc
 This project contains **a number of hidden bugs**. Your task is to **debug and fix them**. The goal is to solve as many as you can—it’s okay if you don’t find all of them.
 
 **Reference:** The correct API behaviour is defined in [api-specifications.md](api-specifications.md). Use it as the source of truth.
